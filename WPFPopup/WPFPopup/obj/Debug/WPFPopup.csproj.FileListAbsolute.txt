@@ -1,0 +1,32 @@
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\ResolveAssemblyReference.cache
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\Window1.baml
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\Window1.g.cs
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\App.g.cs
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\WPFPopup_MarkupCompile.cache
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\WPFPopup.g.resources
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\WPFPopup.Properties.Resources.resources
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\WPFPopup.csproj.GenerateResource.Cache
+C:\Projects\WPF\WPFPopup\WPFPopup\bin\Debug\WPFPopup.exe
+C:\Projects\WPF\WPFPopup\WPFPopup\bin\Debug\WPFPopup.pdb
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\WPFPopup.exe
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\WPFPopup.pdb
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\AnimatePopup.baml
+C:\Projects\WPF\WPFPopup\WPFPopup\obj\Debug\AnimatePopup.g.cs
+D:\other\WPF Popup\WPFPopup\WPFPopup\bin\Debug\WPFPopup.exe
+D:\other\WPF Popup\WPFPopup\WPFPopup\bin\Debug\WPFPopup.pdb
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup.csproj.AssemblyReference.cache
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\AnimatePopup.baml
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\Window1.baml
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\AnimatePopup.g.cs
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\Window1.g.cs
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\App.g.cs
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup_MarkupCompile.cache
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup.g.resources
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup.Properties.Resources.resources
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup.csproj.GenerateResource.cache
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup.csproj.CoreCompileInputs.cache
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup.exe
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup.pdb
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\NavWindow.g.cs
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\WPFPopup_MarkupCompile.lref
+D:\other\WPF Popup\WPFPopup\WPFPopup\obj\Debug\NavWindow.baml
